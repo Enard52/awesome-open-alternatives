@@ -83,6 +83,7 @@
 | **Google Analytics** | [Umami](https://github.com/umami-software/umami) | 极简、快速，可在 5 分钟内快速自建部署的流量追踪系统。 | Next.js, Prisma |
 | **Mixpanel** | [PostHog](https://github.com/PostHog/posthog) | 包含会话回放、功能标志与 A/B 测试的完整产品分析平台。 | Python, TypeScript |
 | **Datadog** | [SigNoz](https://github.com/SigNoz/signoz) | 基于 OpenTelemetry 的分布式链路追踪与 APM 平台。 | Go, React, OpenTelemetry |
+| **UptimeRobot** | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | 可自托管的网站可用性、TLS 证书和域名到期监控，支持公开状态页。 | Python, Django, SQLite, Docker |
 
 ---
 

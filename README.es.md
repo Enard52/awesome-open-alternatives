@@ -83,6 +83,7 @@
 | **Google Analytics** | [Umami](https://github.com/umami-software/umami) | Alternativa rápida y sencilla autoalojable en menos de 5 minutos. | Next.js, Prisma |
 | **Mixpanel** | [PostHog](https://github.com/PostHog/posthog) | Suite completa de analítica de producto con grabación de sesiones y pruebas A/B. | Python, TypeScript |
 | **Datadog** | [SigNoz](https://github.com/SigNoz/signoz) | Plataforma de observabilidad basada en OpenTelemetry con trazas y métricas. | Go, React, OpenTelemetry |
+| **UptimeRobot** | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | Monitoreo autoalojado de disponibilidad web y vencimiento de certificados TLS y dominios, con páginas de estado públicas. | Python, Django, SQLite, Docker |
 
 ---
 

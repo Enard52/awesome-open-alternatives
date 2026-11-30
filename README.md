@@ -83,6 +83,7 @@ Tired of subscription fatigue, vendor lock-in, and opaque data practices? This l
 | **Google Analytics** | [Umami](https://github.com/umami-software/umami) | Simple, fast, privacy-focused alternative with self-hosting under 5 minutes. | Next.js, Prisma |
 | **Mixpanel / Amplitude** | [PostHog](https://github.com/PostHog/posthog) | Complete product analytics suite with session replay, feature flags, and A/B testing. | Python, TypeScript |
 | **Datadog** | [SigNoz](https://github.com/SigNoz/signoz) | Open-source APM & observability platform with traces, metrics, and logs. | Go, React, OpenTelemetry |
+| **UptimeRobot** | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | Self-hosted website uptime, TLS and domain expiry monitoring with public status pages. | Python, Django, SQLite, Docker |
 
 ---
 
